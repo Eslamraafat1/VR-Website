@@ -30,6 +30,7 @@ export default function SiteFooter() {
       </div>
       <div className="gutter flex flex-wrap items-center justify-between gap-3 border-t border-line py-6 max-lg:pb-28">
         <span className="mono-label">{t("footer.rights")}</span>
+        <a href="https://new-portfolio-ashy-xi.vercel.app" rel="author" target="_blank" className="mono-label hover:text-champagne"><bdi dir="ltr">Built by Eslam Raafat</bdi></a>
         <span className="mono-label" dir="ltr">{mall.coordinates.lat} · {mall.coordinates.lng}</span>
       </div>
     </footer>
